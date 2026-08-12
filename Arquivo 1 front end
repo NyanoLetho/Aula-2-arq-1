@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--A tag de Titulo (cabeçalho) é utilizada para titulos de páginas e sessões-->
+    <!--Dependendo do h ele só muda o tamanho do texto-->
+    <h1>Deltarune</h1>
+    <h2>Titulo</h2>
+    <h1>Rweaea</h1>
+    <h2>23</h2>
+    <h3>Titulo</h3>
+    <h4>Titul</h4>
+    <h5>Titulo</h5>
+    <h6>Titulo</h6>
+    <!--A tag de parágrafo serve para textos longos-->
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde modi accusantium suscipit animi obcaecati ratione quam similique ipsa, eius cumque sit quidem quos neque nobis. Et omnis mollitia facere ducimus.</p>
+    <!--Tags de negrito e Itálico-->
+    <p>Lorem ipsum <strong>dolor</strong> sit, amet consectetur adipisicing elit. <strong>Unde modi accusantium suscipit</strong> animi obcaecati ratione quam similique <em>ipsa</em>, eius cumque sit quidem quos neque nobis. Et omnis mollitia facere ducimus.</p>
+    <!--Tag de Imagem-->
+    <img src="Imagemhtml.png">
+    <!--Tag geradora de links-->
+    <a href="https://deltarune.com/dess/">Dess</a>
+    <a href="#">Nada</a>
+
+    <!--Listas ordenadas-->
+    <ol>
+        <li>Kris</li>
+        <li>Susie</li>
+        <li>Ralsei</li>
+        <li>Noelle</li>
+    </ol>
+    <!--Lista não ordenada-->
+    <ul>
+        <li>Knight</li>
+        <li>Carol</li>
+        <li>Tenna</li>
+        <li>Queen</li>
+    </ul>
+
+    <!--Menu de navegação semanticamente correto-->
+    <ul>
+        <li><a href="https://deltarune.com/egg/">Noelle's blog</a></li>
+        <li><a href="https://deltarune.com/ramb/">No Shadow Mantle?</a></li>
+        <li><a href="https://deltarune.com/chair/">What if</a></li>
+    </ul>
+</body>
+</html>
